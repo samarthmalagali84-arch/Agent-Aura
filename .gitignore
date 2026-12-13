@@ -1,0 +1,47 @@
+# ── Secrets & credentials (never commit) ─────────────────────────────────────
+**/config/api_keys.json
+**/config/certs/
+**/config/whatsapp_web/
+**/token*.json
+**/client_secret*.json
+*credentials*.json
+.env
+.env.*
+
+# ── Personal assistant memory & local voice downloads ────────────────────────
+**/memory/long_term.json
+**/memory/*.db
+**/providers/voices/
+
+# ── Python build & cache artifacts ───────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ── Virtual environments ─────────────────────────────────────────────────────
+.venv/
+.venv_*/
+venv/
+env/
+ENV/
+
+# ── Local backups, IDE & OS noise ────────────────────────────────────────────
+_backup_*/
+.kilo/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Runtime output ───────────────────────────────────────────────────────────
+*.log
+logs/
+downloads/
+screenshots/
